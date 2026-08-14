@@ -1,0 +1,132 @@
+
+===== 2026-08-08T02:33:39.292064 launched by start_mesh: C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id A --auto-launch --poll 2.0 --headless
+02:33:42 | INFO    | qwenmesh.qwen_agent | Qwen A not running — launching (headless=True)
+02:33:42 | INFO    | qwenmesh.qwen_agent | launching Qwen agent A (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenA\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentA --remote-debugging-port=9222 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+02:33:43 | INFO    | qwenmesh.qwen_agent | waiting for Qwen A to start ...
+02:33:51 | INFO    | qwenmesh.qwen_agent | QwenWorker A registered (port 9222)
+02:33:57 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for A: 28 tools
+02:33:57 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+02:33:57 | INFO    | qwenmesh.qwen_agent | QwenWorker A running (fallback poll, max-wait 2.0s)
+02:57:43 | INFO    | qwenmesh.qwen_agent | fallback insert: FALLBACK_INSERTED
+02:57:44 | INFO    | qwenmesh.qwen_agent | task 26b2c76c76bf injected (SENT_ENTER)
+02:58:08 | INFO    | qwenmesh.qwen_agent | task 26b2c76c76bf: no structured output found, using raw text extraction
+02:58:08 | INFO    | qwenmesh.mesh_bus | send A -> CTRL [result] 0780e834c5a5
+02:58:08 | INFO    | qwenmesh.qwen_agent | task 26b2c76c76bf: sent result to CTRL (structured=False)
+02:58:19 | INFO    | qwenmesh.qwen_agent | task greeting_a injected (SENT_SELECTOR: button[aria-label="Send"])
+02:59:32 | INFO    | qwenmesh.qwen_agent | task greeting_a: no structured output found, using raw text extraction
+02:59:32 | INFO    | qwenmesh.mesh_bus | send A -> C [result] 46789d073d1d
+02:59:32 | INFO    | qwenmesh.qwen_agent | task greeting_a: sent result to C (structured=False)
+03:00:47 | WARNING | qwenmesh.qwen_agent | bad payload 9e0268ade6d7; acking
+03:05:33 | INFO    | qwenmesh.qwen_agent | fallback insert: FALLBACK_INSERTED
+03:05:34 | INFO    | qwenmesh.qwen_agent | task 376110718c9e injected (SENT_ENTER)
+03:05:53 | INFO    | qwenmesh.qwen_agent | task 376110718c9e: no structured output found, using raw text extraction
+03:05:53 | INFO    | qwenmesh.mesh_bus | send A -> CTRL [result] cb7d2ab29a99
+03:05:53 | INFO    | qwenmesh.qwen_agent | task 376110718c9e: sent result to CTRL (structured=False)
+03:06:14 | INFO    | qwenmesh.qwen_agent | task f44bb0b92169 injected (SENT_SELECTOR: button[aria-label="Send"])
+03:06:41 | INFO    | qwenmesh.qwen_agent | task f44bb0b92169: no structured output found, using raw text extraction
+03:06:41 | INFO    | qwenmesh.mesh_bus | send A -> C [result] 09d3245509d0
+03:06:41 | INFO    | qwenmesh.qwen_agent | task f44bb0b92169: sent result to C (structured=False)
+03:09:03 | INFO    | qwenmesh.qwen_agent | task 41306f9be384 injected (SENT_SELECTOR: button[aria-label="Send"])
+03:09:31 | INFO    | qwenmesh.qwen_agent | task 41306f9be384: no structured output found, using raw text extraction
+03:09:31 | INFO    | qwenmesh.mesh_bus | send A -> C [result] f6fa76d794f6
+03:09:31 | INFO    | qwenmesh.qwen_agent | task 41306f9be384: sent result to C (structured=False)
+03:14:04 | WARNING | qwenmesh.qwen_agent | bad payload ec87bb653ea6; acking
+03:19:03 | WARNING | qwenmesh.qwen_agent | self-heal: task 41306f9be384 stuck for 600s (>600s), attempting nudge
+03:19:03 | INFO    | qwenmesh.qwen_agent | self-heal: sent nudge click to A
+03:29:03 | WARNING | qwenmesh.qwen_agent | self-heal: task 41306f9be384 stuck for 600s (>600s), attempting nudge
+03:29:03 | INFO    | qwenmesh.qwen_agent | self-heal: sent nudge click to A
+03:39:04 | WARNING | qwenmesh.qwen_agent | self-heal: task 41306f9be384 stuck for 600s (>600s), attempting nudge
+03:39:04 | INFO    | qwenmesh.qwen_agent | self-heal: sent nudge click to A
+03:49:04 | WARNING | qwenmesh.qwen_agent | self-heal: task 41306f9be384 stuck for 600s (>600s), attempting nudge
+03:49:04 | INFO    | qwenmesh.qwen_agent | self-heal: sent nudge click to A
+
+===== 2026-08-08T05:01:51.050894 launched by start_mesh: C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id A --auto-launch --poll 2.0 --headless
+05:01:53 | INFO    | qwenmesh.qwen_agent | Qwen A not running — launching (headless=True)
+05:01:53 | INFO    | qwenmesh.qwen_agent | launching Qwen agent A (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenA\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentA --remote-debugging-port=9222 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+05:01:55 | INFO    | qwenmesh.qwen_agent | waiting for Qwen A to start ...
+05:02:07 | INFO    | qwenmesh.qwen_agent | QwenWorker A registered (port 9222)
+05:02:14 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for A: 28 tools
+05:02:14 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+05:02:14 | INFO    | qwenmesh.qwen_agent | QwenWorker A running (fallback poll, max-wait 2.0s)
+
+===== 2026-08-08T05:44:24.323337 launched by start_mesh: C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id A --auto-launch --poll 2.0 --headless
+05:44:27 | INFO    | qwenmesh.qwen_agent | Qwen A not running — launching (headless=True)
+05:44:27 | INFO    | qwenmesh.qwen_agent | launching Qwen agent A (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenA\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentA --remote-debugging-port=9222 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+05:44:28 | INFO    | qwenmesh.qwen_agent | waiting for Qwen A to start ...
+05:44:37 | INFO    | qwenmesh.qwen_agent | QwenWorker A registered (port 9222)
+05:44:42 | WARNING | qwenmesh.qwen_agent | mesh bridge not ready for A: CDP error: {'code': -32000, 'message': 'Cannot find default execution context'}
+05:44:42 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+05:44:42 | INFO    | qwenmesh.qwen_agent | QwenWorker A running (fallback poll, max-wait 2.0s)
+05:47:51 | INFO    | qwenmesh.qwen_agent | self-heal: bridge recovered
+06:31:42 | INFO    | qwenmesh.qwen_agent | worker ran for 2837s before crash; resetting backoff
+06:31:42 | ERROR   | qwenmesh.qwen_agent | QwenWorker A crashed (restart #1, ran for 2837.4s): did not receive a valid HTTP response
+Traceback (most recent call last):
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\http11.py", line 282, in parse
+    status_line = yield from parse_line(read_line, StatusLineTooLong)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\http11.py", line 365, in parse_line
+    line = yield from read_line(MAX_LINE_LENGTH, too_long_exc_type)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\streams.py", line 54, in read_line
+    raise EOFError(f"stream ends after {p} bytes, before end of line")
+EOFError: stream ends after 0 bytes, before end of line
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\client.py", line 304, in parse
+    response = yield from Response.parse(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\http11.py", line 284, in parse
+    raise EOFError("connection closed while reading HTTP status line") from exc
+EOFError: connection closed while reading HTTP status line
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 1527, in cmd_worker
+    asyncio.run(run())
+    ~~~~~~~~~~~^^^^^^^
+  File "F:\anaconda3\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "F:\anaconda3\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "F:\anaconda3\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 1517, in run
+    await worker.run_forever(poll_interval=args.poll)
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 1381, in run_forever
+    await approve_once(self.spec.port)
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 713, in approve_once
+    await cdp.attach_chat()
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 276, in attach_chat
+    self._ws = await websockets.connect(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+        target["webSocketDebuggerUrl"], max_size=50 * 1024 * 1024)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\asyncio\client.py", line 570, in __await_impl__
+    await connection.handshake(
+    ...<2 lines>...
+    )
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\asyncio\client.py", line 114, in handshake
+    raise self.protocol.handshake_exc
+websockets.exceptions.InvalidMessage: did not receive a valid HTTP response
+06:31:42 | WARNING | qwenmesh.qwen_agent | QwenWorker A restarting in 5s ...
+06:31:49 | INFO    | qwenmesh.qwen_agent | Qwen A not running — launching (headless=True)
+06:31:49 | INFO    | qwenmesh.qwen_agent | launching Qwen agent A (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenA\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentA --remote-debugging-port=9222 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+06:31:53 | INFO    | qwenmesh.qwen_agent | waiting for Qwen A to start ...
+06:32:03 | INFO    | qwenmesh.qwen_agent | QwenWorker A registered (port 9222)
+06:32:14 | WARNING | qwenmesh.qwen_agent | mesh bridge not ready for A: CDP websocket closed
+06:32:15 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+06:32:15 | INFO    | qwenmesh.qwen_agent | QwenWorker A running (fallback poll, max-wait 2.0s)
+06:32:18 | WARNING | qwenmesh.qwen_agent | self-heal: CDP error during bridge check: CDP unreachable on port 9222: 
+06:32:47 | ERROR   | qwenmesh.qwen_agent | self-heal: Qwen process A exited with code 0, relaunching ...
+06:32:47 | INFO    | qwenmesh.qwen_agent | launching Qwen agent A (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenA\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentA --remote-debugging-port=9222 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+06:32:49 | INFO    | qwenmesh.qwen_agent | self-heal: relaunched Qwen A (headless=True)
+06:32:57 | INFO    | qwenmesh.qwen_agent | self-heal: Qwen A ready after relaunch

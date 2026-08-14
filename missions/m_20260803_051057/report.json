@@ -1,0 +1,27 @@
+{
+  "mission_id": "m_20260803_051057",
+  "name": "Sample Deterministic Mission",
+  "objective": "Prove the v2 mesh can run a multi-step mission: two parallel file writes, then a directory listing that depends on both.\n",
+  "success": true,
+  "finished_at": "2026-08-03T05:11:01.470057",
+  "tasks": {
+    "write_alpha": {
+      "status": "done",
+      "retries": 0,
+      "result": "Successfully wrote to C:\\Users\\RAJEEV KUMAR\\QwenMeshV2\\data\\sample_mission\\alpha.txt (1 lines) ",
+      "agent": "PW1"
+    },
+    "write_beta": {
+      "status": "done",
+      "retries": 0,
+      "result": "Successfully wrote to C:\\Users\\RAJEEV KUMAR\\QwenMeshV2\\data\\sample_mission\\beta.txt (1 lines) ",
+      "agent": "PW1"
+    },
+    "verify_both": {
+      "status": "done",
+      "retries": 0,
+      "result": "[FILE] alpha.txt\n[FILE] beta.txt",
+      "agent": "PW1"
+    }
+  }
+}

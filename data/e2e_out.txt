@@ -1,0 +1,3 @@
+[OK] task on bus: 7805e9853eb3
+[OK] worker picked up the task
+[OK] sent tool-call nudge

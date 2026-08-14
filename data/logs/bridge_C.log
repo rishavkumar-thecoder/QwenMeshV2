@@ -1,0 +1,34 @@
+
+===== 2026-08-08T02:33:39.306660 launched by start_mesh: C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id C --auto-launch --poll 2.0
+02:33:42 | INFO    | qwenmesh.qwen_agent | Qwen C not running — launching (headless=False)
+02:33:42 | INFO    | qwenmesh.qwen_agent | launching Qwen agent C: C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenC\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentC --remote-debugging-port=9224
+02:33:42 | INFO    | qwenmesh.qwen_agent | waiting for Qwen C to start ...
+02:33:50 | INFO    | qwenmesh.qwen_agent | QwenWorker C registered (port 9224)
+02:33:57 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for C: 28 tools
+02:33:57 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+02:33:57 | INFO    | qwenmesh.qwen_agent | QwenWorker C running (fallback poll, max-wait 2.0s)
+02:58:55 | WARNING | qwenmesh.qwen_agent | bad payload c096eccfbb88; acking
+02:59:07 | WARNING | qwenmesh.qwen_agent | bad payload 9ca2b64a7f91; acking
+03:09:35 | WARNING | qwenmesh.qwen_agent | bad payload fcee4fc254d5; acking
+
+===== 2026-08-08T05:01:51.077686 launched by start_mesh: C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id C --auto-launch --poll 2.0
+05:01:53 | INFO    | qwenmesh.qwen_agent | Qwen C not running — launching (headless=False)
+05:01:53 | INFO    | qwenmesh.qwen_agent | launching Qwen agent C: C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenC\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentC --remote-debugging-port=9224
+05:01:55 | INFO    | qwenmesh.qwen_agent | waiting for Qwen C to start ...
+05:02:06 | INFO    | qwenmesh.qwen_agent | QwenWorker C registered (port 9224)
+05:02:23 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for C: 28 tools
+05:02:23 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+05:02:23 | INFO    | qwenmesh.qwen_agent | QwenWorker C running (fallback poll, max-wait 2.0s)
+
+===== 2026-08-08T05:44:24.346060 launched by start_mesh: C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id C --auto-launch --poll 2.0
+05:44:27 | INFO    | qwenmesh.qwen_agent | Qwen C not running — launching (headless=False)
+05:44:27 | INFO    | qwenmesh.qwen_agent | launching Qwen agent C: C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenC\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentC --remote-debugging-port=9224
+05:44:28 | INFO    | qwenmesh.qwen_agent | waiting for Qwen C to start ...
+05:44:44 | INFO    | qwenmesh.qwen_agent | QwenWorker C registered (port 9224)
+05:44:47 | WARNING | qwenmesh.qwen_agent | mesh bridge not ready for C: CDP error: {'code': -32000, 'message': 'Cannot find default execution context'}
+05:44:47 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+05:44:47 | INFO    | qwenmesh.qwen_agent | QwenWorker C running (fallback poll, max-wait 2.0s)
+05:47:52 | INFO    | qwenmesh.qwen_agent | self-heal: bridge recovered
+06:32:04 | ERROR   | qwenmesh.qwen_agent | self-heal: Qwen process C exited with code 0, relaunching ...
+06:32:04 | INFO    | qwenmesh.qwen_agent | launching Qwen agent C: C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenC\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentC --remote-debugging-port=9224
+06:32:06 | INFO    | qwenmesh.qwen_agent | self-heal: relaunched Qwen C (headless=False)

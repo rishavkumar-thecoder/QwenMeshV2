@@ -1,0 +1,351 @@
+02:33:42 | INFO    | qwenmesh.qwen_agent | Qwen B not running — launching (headless=True)
+02:33:42 | INFO    | qwenmesh.qwen_agent | Qwen A not running — launching (headless=True)
+02:33:42 | INFO    | qwenmesh.qwen_agent | Qwen C not running — launching (headless=False)
+02:33:42 | INFO    | qwenmesh.qwen_agent | launching Qwen agent C: C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenC\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentC --remote-debugging-port=9224
+02:33:42 | INFO    | qwenmesh.qwen_agent | launching Qwen agent B (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenB\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentB --remote-debugging-port=9223 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+02:33:42 | INFO    | qwenmesh.qwen_agent | launching Qwen agent A (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenA\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentA --remote-debugging-port=9222 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+02:33:42 | INFO    | qwenmesh.qwen_agent | waiting for Qwen C to start ...
+02:33:42 | INFO    | qwenmesh.qwen_agent | waiting for Qwen B to start ...
+02:33:43 | INFO    | qwenmesh.qwen_agent | waiting for Qwen A to start ...
+02:33:50 | INFO    | qwenmesh.qwen_agent | QwenWorker C registered (port 9224)
+02:33:51 | INFO    | qwenmesh.qwen_agent | QwenWorker A registered (port 9222)
+02:33:52 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+02:33:56 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+02:33:56 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+02:33:57 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for A: 28 tools
+02:33:57 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+02:33:57 | INFO    | qwenmesh.qwen_agent | QwenWorker A running (fallback poll, max-wait 2.0s)
+02:33:57 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for C: 28 tools
+02:33:57 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+02:33:57 | INFO    | qwenmesh.qwen_agent | QwenWorker C running (fallback poll, max-wait 2.0s)
+02:33:57 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+02:33:57 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+02:33:57 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+02:33:57 | INFO    | qwenmesh.qwen_agent | QwenWorker B running (fallback poll, max-wait 2.0s)
+02:49:01 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+02:49:08 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+02:49:32 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+02:52:52 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+02:54:01 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+02:54:49 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+02:55:05 | INFO    | qwenmesh.mesh_bus | knowledge deleted by C: 86a907bbedb6:findings
+02:55:05 | INFO    | qwenmesh.mesh_bus | knowledge deleted by C: be5fab2eb908:findings
+02:55:05 | INFO    | qwenmesh.mesh_bus | knowledge deleted by C: cd5708bd5e76:findings
+02:55:05 | INFO    | qwenmesh.mesh_bus | knowledge deleted by C: 589eb86b6794:findings
+02:55:05 | INFO    | qwenmesh.mesh_bus | knowledge deleted by C: 2ee0982996b6:findings
+02:55:05 | INFO    | qwenmesh.mesh_bus | knowledge deleted by C: dbeec5e7615d:findings
+02:55:05 | INFO    | qwenmesh.mesh_bus | knowledge deleted by C: 1820d80ab5b3:findings
+02:55:05 | INFO    | qwenmesh.mesh_bus | knowledge deleted by C: 911f00972edc:findings
+02:55:05 | INFO    | qwenmesh.mesh_bus | knowledge deleted by C: native_test_9ff0ef5b:findings
+02:55:05 | INFO    | qwenmesh.mesh_bus | knowledge deleted by C: 82db79e8f16a:findings
+02:55:05 | INFO    | qwenmesh.mesh_bus | knowledge deleted by C: f79cc6959894:findings
+02:57:17 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+02:57:41 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+02:57:41 | INFO    | qwenmesh.mesh_bus | send C -> A [task] 26b2c76c76bf
+02:57:41 | INFO    | qwenmesh.mesh_bus | send C -> B [task] e808aebe99c3
+02:57:43 | INFO    | qwenmesh.qwen_agent | fallback insert: FALLBACK_INSERTED
+02:57:43 | INFO    | qwenmesh.qwen_agent | fallback insert: FALLBACK_INSERTED
+02:57:44 | INFO    | qwenmesh.qwen_agent | task 26b2c76c76bf injected (SENT_ENTER)
+02:57:44 | INFO    | qwenmesh.qwen_agent | task e808aebe99c3 injected (SENT_ENTER)
+02:58:08 | INFO    | qwenmesh.qwen_agent | task 26b2c76c76bf: no structured output found, using raw text extraction
+02:58:08 | INFO    | qwenmesh.mesh_bus | send A -> CTRL [result] 0780e834c5a5
+02:58:08 | INFO    | qwenmesh.qwen_agent | task 26b2c76c76bf: sent result to CTRL (structured=False)
+02:58:08 | INFO    | qwenmesh.qwen_agent | task e808aebe99c3: no structured output found, using raw text extraction
+02:58:08 | INFO    | qwenmesh.mesh_bus | send B -> CTRL [result] 233d9baa2618
+02:58:08 | INFO    | qwenmesh.qwen_agent | task e808aebe99c3: sent result to CTRL (structured=False)
+02:58:17 | INFO    | qwenmesh.mesh_bus | task recorded greeting_a -> A [assigned]
+02:58:17 | INFO    | qwenmesh.mesh_bus | send C -> A [task] 115152954376
+02:58:17 | INFO    | qwenmesh.leader | task greeting_a assigned to A (load=1)
+02:58:17 | INFO    | qwenmesh.mesh_bus | task recorded greeting_b -> B [assigned]
+02:58:17 | INFO    | qwenmesh.mesh_bus | send C -> B [task] 5218b5d46a87
+02:58:17 | INFO    | qwenmesh.leader | task greeting_b assigned to B (load=1)
+02:58:19 | INFO    | qwenmesh.qwen_agent | task greeting_a injected (SENT_SELECTOR: button[aria-label="Send"])
+02:58:19 | INFO    | qwenmesh.qwen_agent | task greeting_b injected (SENT_SELECTOR: button[aria-label="Send"])
+02:58:22 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+02:58:22 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+02:58:55 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+02:58:55 | INFO    | qwenmesh.mesh_bus | send B -> C [chat] c096eccfbb88
+02:58:55 | WARNING | qwenmesh.qwen_agent | bad payload c096eccfbb88; acking
+02:58:59 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+02:59:07 | INFO    | qwenmesh.mesh_bus | send A -> C [chat] 9ca2b64a7f91
+02:59:07 | WARNING | qwenmesh.qwen_agent | bad payload 9ca2b64a7f91; acking
+02:59:17 | INFO    | qwenmesh.qwen_agent | task greeting_b: no structured output found, using raw text extraction
+02:59:17 | INFO    | qwenmesh.mesh_bus | send B -> C [result] 6e4162b2cf6b
+02:59:17 | INFO    | qwenmesh.qwen_agent | task greeting_b: sent result to C (structured=False)
+02:59:32 | INFO    | qwenmesh.qwen_agent | task greeting_a: no structured output found, using raw text extraction
+02:59:32 | INFO    | qwenmesh.mesh_bus | send A -> C [result] 46789d073d1d
+02:59:32 | INFO    | qwenmesh.qwen_agent | task greeting_a: sent result to C (structured=False)
+03:00:47 | INFO    | qwenmesh.mesh_bus | send C -> A [chat] 9e0268ade6d7
+03:00:47 | INFO    | qwenmesh.mesh_bus | send C -> B [chat] 7f199965dfa2
+03:00:47 | WARNING | qwenmesh.qwen_agent | bad payload 7f199965dfa2; acking
+03:00:47 | WARNING | qwenmesh.qwen_agent | bad payload 9e0268ade6d7; acking
+03:03:51 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+03:04:13 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+03:05:10 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+03:05:32 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+03:05:32 | INFO    | qwenmesh.mesh_bus | send C -> A [task] 376110718c9e
+03:05:32 | INFO    | qwenmesh.mesh_bus | send C -> B [task] a715c60e7710
+03:05:33 | INFO    | qwenmesh.qwen_agent | fallback insert: FALLBACK_INSERTED
+03:05:33 | INFO    | qwenmesh.qwen_agent | fallback insert: FALLBACK_INSERTED
+03:05:34 | INFO    | qwenmesh.qwen_agent | task a715c60e7710 injected (SENT_ENTER)
+03:05:34 | INFO    | qwenmesh.qwen_agent | task 376110718c9e injected (SENT_ENTER)
+03:05:52 | INFO    | qwenmesh.qwen_agent | task a715c60e7710: no structured output found, using raw text extraction
+03:05:52 | INFO    | qwenmesh.mesh_bus | send B -> CTRL [result] 74e4490901c3
+03:05:52 | INFO    | qwenmesh.qwen_agent | task a715c60e7710: sent result to CTRL (structured=False)
+03:05:53 | INFO    | qwenmesh.qwen_agent | task 376110718c9e: no structured output found, using raw text extraction
+03:05:53 | INFO    | qwenmesh.mesh_bus | send A -> CTRL [result] cb7d2ab29a99
+03:05:53 | INFO    | qwenmesh.qwen_agent | task 376110718c9e: sent result to CTRL (structured=False)
+03:06:12 | INFO    | qwenmesh.mesh_bus | task recorded f44bb0b92169 -> A [assigned]
+03:06:12 | INFO    | qwenmesh.mesh_bus | send C -> A [task] 9ab0974b8e5b
+03:06:12 | INFO    | qwenmesh.leader | task f44bb0b92169 assigned to A (load=1)
+03:06:14 | INFO    | qwenmesh.qwen_agent | task f44bb0b92169 injected (SENT_SELECTOR: button[aria-label="Send"])
+03:06:15 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+03:06:18 | INFO    | qwenmesh.mesh_bus | task recorded 41306f9be384 -> B [assigned]
+03:06:18 | INFO    | qwenmesh.mesh_bus | send C -> B [task] 02c5039a7ea2
+03:06:18 | INFO    | qwenmesh.leader | task 41306f9be384 assigned to B (load=1)
+03:06:21 | INFO    | qwenmesh.qwen_agent | task 41306f9be384 injected (SENT_SELECTOR: button[aria-label="Send"])
+03:06:22 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+03:06:41 | INFO    | qwenmesh.qwen_agent | task f44bb0b92169: no structured output found, using raw text extraction
+03:06:41 | INFO    | qwenmesh.mesh_bus | send A -> C [result] 09d3245509d0
+03:06:41 | INFO    | qwenmesh.qwen_agent | task f44bb0b92169: sent result to C (structured=False)
+03:08:22 | WARNING | qwenmesh.qwen_agent | task 41306f9be384: Qwen did not finish generating within timeout
+03:08:22 | INFO    | qwenmesh.mesh_bus | send B -> C [result] 5d855fd1b4d1
+03:08:22 | INFO    | qwenmesh.leader | result collected: task=41306f9be384 agent=B status=failed structured=False
+03:09:01 | INFO    | qwenmesh.mesh_bus | send C -> A [task] 8ff5b4881d8c
+03:09:01 | INFO    | qwenmesh.leader | task 41306f9be384 retried (attempt 1) -> A (hint: Please keep your response very short - just one line with the greeting message)
+03:09:03 | INFO    | qwenmesh.qwen_agent | task 41306f9be384 injected (SENT_SELECTOR: button[aria-label="Send"])
+03:09:04 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+03:09:31 | INFO    | qwenmesh.qwen_agent | task 41306f9be384: no structured output found, using raw text extraction
+03:09:31 | INFO    | qwenmesh.mesh_bus | send A -> C [result] f6fa76d794f6
+03:09:31 | INFO    | qwenmesh.qwen_agent | task 41306f9be384: sent result to C (structured=False)
+03:09:35 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+03:09:35 | INFO    | qwenmesh.mesh_bus | send B -> C [chat] fcee4fc254d5
+03:09:35 | WARNING | qwenmesh.qwen_agent | bad payload fcee4fc254d5; acking
+03:11:06 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+03:14:04 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+03:14:04 | INFO    | qwenmesh.mesh_bus | send C -> A [task] ec87bb653ea6
+03:14:04 | INFO    | qwenmesh.mesh_bus | send C -> B [task] e186430a24f5
+03:14:04 | WARNING | qwenmesh.qwen_agent | bad payload ec87bb653ea6; acking
+03:14:04 | WARNING | qwenmesh.qwen_agent | bad payload e186430a24f5; acking
+03:16:21 | WARNING | qwenmesh.qwen_agent | self-heal: task 41306f9be384 stuck for 600s (>600s), attempting nudge
+03:16:21 | INFO    | qwenmesh.qwen_agent | self-heal: sent nudge click to B
+03:19:03 | WARNING | qwenmesh.qwen_agent | self-heal: task 41306f9be384 stuck for 600s (>600s), attempting nudge
+03:19:03 | INFO    | qwenmesh.qwen_agent | self-heal: sent nudge click to A
+03:20:23 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+03:21:03 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+03:23:14 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+03:24:22 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+03:24:37 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+03:26:21 | WARNING | qwenmesh.qwen_agent | self-heal: task 41306f9be384 stuck for 600s (>600s), attempting nudge
+03:26:21 | INFO    | qwenmesh.qwen_agent | self-heal: sent nudge click to B
+03:29:03 | WARNING | qwenmesh.qwen_agent | self-heal: task 41306f9be384 stuck for 600s (>600s), attempting nudge
+03:29:03 | INFO    | qwenmesh.qwen_agent | self-heal: sent nudge click to A
+03:33:12 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+03:34:07 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+03:36:21 | WARNING | qwenmesh.qwen_agent | self-heal: task 41306f9be384 stuck for 600s (>600s), attempting nudge
+03:36:21 | INFO    | qwenmesh.qwen_agent | self-heal: sent nudge click to B
+03:36:49 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+03:39:04 | WARNING | qwenmesh.qwen_agent | self-heal: task 41306f9be384 stuck for 600s (>600s), attempting nudge
+03:39:04 | INFO    | qwenmesh.qwen_agent | self-heal: sent nudge click to A
+03:44:22 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+03:45:30 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+03:46:21 | WARNING | qwenmesh.qwen_agent | self-heal: task 41306f9be384 stuck for 600s (>600s), attempting nudge
+03:46:21 | INFO    | qwenmesh.qwen_agent | self-heal: sent nudge click to B
+03:49:04 | WARNING | qwenmesh.qwen_agent | self-heal: task 41306f9be384 stuck for 600s (>600s), attempting nudge
+03:49:04 | INFO    | qwenmesh.qwen_agent | self-heal: sent nudge click to A
+05:01:53 | INFO    | qwenmesh.qwen_agent | Qwen A not running — launching (headless=True)
+05:01:53 | INFO    | qwenmesh.qwen_agent | launching Qwen agent B (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenB\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentB --remote-debugging-port=9223 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+05:01:53 | INFO    | qwenmesh.qwen_agent | launching Qwen agent A (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenA\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentA --remote-debugging-port=9222 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+05:01:53 | INFO    | qwenmesh.qwen_agent | Qwen C not running — launching (headless=False)
+05:01:53 | INFO    | qwenmesh.qwen_agent | launching Qwen agent C: C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenC\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentC --remote-debugging-port=9224
+05:01:55 | INFO    | qwenmesh.qwen_agent | waiting for Qwen A to start ...
+05:01:55 | INFO    | qwenmesh.qwen_agent | waiting for Qwen C to start ...
+05:01:55 | INFO    | qwenmesh.qwen_agent | waiting for Qwen B to start ...
+05:02:04 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+05:02:06 | INFO    | qwenmesh.qwen_agent | QwenWorker C registered (port 9224)
+05:02:07 | INFO    | qwenmesh.qwen_agent | QwenWorker A registered (port 9222)
+05:02:12 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+05:02:12 | WARNING | qwenmesh.qwen_agent | mesh bridge not ready for B: CDP error: {'code': -32000, 'message': 'Cannot find default execution context'}
+05:02:12 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+05:02:12 | INFO    | qwenmesh.qwen_agent | QwenWorker B running (fallback poll, max-wait 2.0s)
+05:02:14 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+05:02:14 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for A: 28 tools
+05:02:14 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+05:02:14 | INFO    | qwenmesh.qwen_agent | QwenWorker A running (fallback poll, max-wait 2.0s)
+05:02:23 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+05:02:23 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for C: 28 tools
+05:02:23 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+05:02:23 | INFO    | qwenmesh.qwen_agent | QwenWorker C running (fallback poll, max-wait 2.0s)
+05:44:27 | INFO    | qwenmesh.qwen_agent | Qwen B not running — launching (headless=True)
+
+05:44:27 | INFO    | qwenmesh.qwen_agent | Qwen A not running — launching (headless=True)
+05:44:27 | INFO    | qwenmesh.qwen_agent | launching Qwen agent C: C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenC\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentC --remote-debugging-port=9224
+05:44:27 | INFO    | qwenmesh.qwen_agent | launching Qwen agent B (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenB\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentB --remote-debugging-port=9223 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+05:44:27 | INFO    | qwenmesh.qwen_agent | launching Qwen agent A (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenA\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentA --remote-debugging-port=9222 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+05:44:28 | INFO    | qwenmesh.qwen_agent | waiting for Qwen A to start ...
+05:44:28 | INFO    | qwenmesh.qwen_agent | waiting for Qwen C to start ...
+05:44:28 | INFO    | qwenmesh.qwen_agent | waiting for Qwen B to start ...
+05:44:37 | INFO    | qwenmesh.qwen_agent | QwenWorker A registered (port 9222)
+05:44:39 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+05:44:42 | WARNING | qwenmesh.qwen_agent | mesh bridge not ready for A: CDP error: {'code': -32000, 'message': 'Cannot find default execution context'}
+05:44:42 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+05:44:42 | INFO    | qwenmesh.qwen_agent | QwenWorker A running (fallback poll, max-wait 2.0s)
+05:44:44 | INFO    | qwenmesh.qwen_agent | QwenWorker C registered (port 9224)
+05:44:45 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+05:44:46 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+05:44:46 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+05:44:46 | INFO    | qwenmesh.qwen_agent | QwenWorker B running (fallback poll, max-wait 2.0s)
+05:44:47 | WARNING | qwenmesh.qwen_agent | mesh bridge not ready for C: CDP error: {'code': -32000, 'message': 'Cannot find default execution context'}
+05:44:47 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+05:44:47 | INFO    | qwenmesh.qwen_agent | QwenWorker C running (fallback poll, max-wait 2.0s)
+05:47:51 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+05:47:51 | INFO    | qwenmesh.qwen_agent | self-heal: bridge recovered
+05:47:52 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+05:47:52 | INFO    | qwenmesh.qwen_agent | self-heal: bridge recovered
+05:52:51 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+05:52:51 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+05:52:51 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+05:55:12 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+05:57:51 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+06:01:13 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+06:05:04 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+06:07:49 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+06:07:49 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+06:07:52 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+06:12:52 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+06:12:52 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+06:12:52 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+06:17:42 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+06:17:52 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+06:25:43 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+06:27:52 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent C starting (stdio)
+06:31:39 | INFO    | qwenmesh.qwen_agent | worker ran for 2834s before crash; resetting backoff
+06:31:39 | ERROR   | qwenmesh.qwen_agent | QwenWorker B crashed (restart #1, ran for 2834.5s): server rejected WebSocket connection: HTTP 500
+Traceback (most recent call last):
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 1527, in cmd_worker
+    asyncio.run(run())
+    ~~~~~~~~~~~^^^^^^^
+  File "F:\anaconda3\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "F:\anaconda3\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "F:\anaconda3\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 1517, in run
+    await worker.run_forever(poll_interval=args.poll)
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 1381, in run_forever
+    await approve_once(self.spec.port)
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 713, in approve_once
+    await cdp.attach_chat()
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 276, in attach_chat
+    self._ws = await websockets.connect(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+        target["webSocketDebuggerUrl"], max_size=50 * 1024 * 1024)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\asyncio\client.py", line 570, in __await_impl__
+    await connection.handshake(
+    ...<2 lines>...
+    )
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\asyncio\client.py", line 114, in handshake
+    raise self.protocol.handshake_exc
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\client.py", line 334, in parse
+    self.process_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\client.py", line 145, in process_response
+    raise InvalidStatus(response)
+websockets.exceptions.InvalidStatus: server rejected WebSocket connection: HTTP 500
+06:31:39 | WARNING | qwenmesh.qwen_agent | QwenWorker B restarting in 5s ...
+06:31:42 | INFO    | qwenmesh.qwen_agent | worker ran for 2837s before crash; resetting backoff
+06:31:42 | ERROR   | qwenmesh.qwen_agent | QwenWorker A crashed (restart #1, ran for 2837.4s): did not receive a valid HTTP response
+Traceback (most recent call last):
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\http11.py", line 282, in parse
+    status_line = yield from parse_line(read_line, StatusLineTooLong)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\http11.py", line 365, in parse_line
+    line = yield from read_line(MAX_LINE_LENGTH, too_long_exc_type)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\streams.py", line 54, in read_line
+    raise EOFError(f"stream ends after {p} bytes, before end of line")
+EOFError: stream ends after 0 bytes, before end of line
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\client.py", line 304, in parse
+    response = yield from Response.parse(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\http11.py", line 284, in parse
+    raise EOFError("connection closed while reading HTTP status line") from exc
+EOFError: connection closed while reading HTTP status line
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 1527, in cmd_worker
+    asyncio.run(run())
+    ~~~~~~~~~~~^^^^^^^
+  File "F:\anaconda3\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "F:\anaconda3\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "F:\anaconda3\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 1517, in run
+    await worker.run_forever(poll_interval=args.poll)
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 1381, in run_forever
+    await approve_once(self.spec.port)
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 713, in approve_once
+    await cdp.attach_chat()
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\qwenmesh\qwen_agent.py", line 276, in attach_chat
+    self._ws = await websockets.connect(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+        target["webSocketDebuggerUrl"], max_size=50 * 1024 * 1024)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\asyncio\client.py", line 570, in __await_impl__
+    await connection.handshake(
+    ...<2 lines>...
+    )
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Lib\site-packages\websockets\asyncio\client.py", line 114, in handshake
+    raise self.protocol.handshake_exc
+websockets.exceptions.InvalidMessage: did not receive a valid HTTP response
+06:31:42 | WARNING | qwenmesh.qwen_agent | QwenWorker A restarting in 5s ...
+06:31:46 | INFO    | qwenmesh.qwen_agent | Qwen B not running — launching (headless=True)
+06:31:46 | INFO    | qwenmesh.qwen_agent | launching Qwen agent B (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenB\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentB --remote-debugging-port=9223 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+06:31:48 | INFO    | qwenmesh.qwen_agent | waiting for Qwen B to start ...
+06:31:49 | INFO    | qwenmesh.qwen_agent | Qwen A not running — launching (headless=True)
+06:31:49 | INFO    | qwenmesh.qwen_agent | launching Qwen agent A (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenA\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentA --remote-debugging-port=9222 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+06:31:53 | INFO    | qwenmesh.qwen_agent | waiting for Qwen A to start ...
+06:31:56 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+06:32:01 | WARNING | qwenmesh.qwen_agent | mesh bridge not ready for B: CDP error: {'code': -32000, 'message': 'Cannot find default execution context'}
+06:32:01 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+06:32:01 | INFO    | qwenmesh.qwen_agent | QwenWorker B running (fallback poll, max-wait 2.0s)
+06:32:03 | INFO    | qwenmesh.qwen_agent | QwenWorker A registered (port 9222)
+06:32:04 | ERROR   | qwenmesh.qwen_agent | self-heal: Qwen process C exited with code 0, relaunching ...
+06:32:04 | INFO    | qwenmesh.qwen_agent | launching Qwen agent C: C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenC\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentC --remote-debugging-port=9224
+06:32:06 | INFO    | qwenmesh.qwen_agent | self-heal: relaunched Qwen C (headless=False)
+06:32:10 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent A starting (stdio)
+06:32:14 | WARNING | qwenmesh.qwen_agent | mesh bridge not ready for A: CDP websocket closed
+06:32:15 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+06:32:15 | INFO    | qwenmesh.qwen_agent | QwenWorker A running (fallback poll, max-wait 2.0s)
+06:32:15 | WARNING | qwenmesh.qwen_agent | self-heal: CDP error during bridge check: CDP websocket closed
+06:32:18 | WARNING | qwenmesh.qwen_agent | self-heal: CDP error during bridge check: CDP unreachable on port 9222: 
+06:32:19 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+06:32:34 | ERROR   | qwenmesh.qwen_agent | self-heal: Qwen process B exited with code 0, relaunching ...
+06:32:34 | INFO    | qwenmesh.qwen_agent | launching Qwen agent B (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenB\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentB --remote-debugging-port=9223 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+06:32:37 | INFO    | qwenmesh.qwen_agent | self-heal: relaunched Qwen B (headless=True)
+06:32:44 | INFO    | qwenmesh.qwen_agent | self-heal: Qwen B ready after relaunch
+06:32:47 | ERROR   | qwenmesh.qwen_agent | self-heal: Qwen process A exited with code 0, relaunching ...
+06:32:47 | INFO    | qwenmesh.qwen_agent | launching Qwen agent A (HEADLESS): C:\Users\RAJEEV KUMAR\AppData\Local\Programs\QwenA\Qwen.exe --user-data-dir=C:\Users\RAJEEV KUMAR\QwenAgentA --remote-debugging-port=9222 --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-renderer-backgrounding --disable-features=CalculateNativeWinOcclusion,IntensiveWakeUpThrottling --disable-features=HardwareMediaKeyHandling --no-first-run --no-default-browser-check
+06:32:49 | INFO    | qwenmesh.qwen_agent | self-heal: relaunched Qwen A (headless=True)
+06:32:50 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+06:32:50 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+06:32:57 | INFO    | qwenmesh.qwen_agent | self-heal: Qwen A ready after relaunch

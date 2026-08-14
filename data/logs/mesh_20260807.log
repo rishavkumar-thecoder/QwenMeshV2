@@ -1,0 +1,260 @@
+00:51:23 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+00:51:23 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+00:51:28 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+00:51:28 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent D starting (stdio)
+00:51:28 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+00:51:28 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+00:51:28 | INFO    | qwenmesh.qwen_agent | QwenWorker D running (fallback poll, max-wait 2.0s)
+00:51:28 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+00:51:28 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+00:51:28 | INFO    | qwenmesh.qwen_agent | QwenWorker B running (fallback poll, max-wait 2.0s)
+00:51:52 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+00:51:52 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+00:51:53 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+00:51:53 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+00:51:53 | INFO    | qwenmesh.qwen_agent | QwenWorker D running (fallback poll, max-wait 2.0s)
+00:51:53 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+00:51:53 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+00:51:53 | INFO    | qwenmesh.qwen_agent | QwenWorker B running (fallback poll, max-wait 2.0s)
+00:52:00 | INFO    | qwenmesh.mesh_bus | task recorded 95b21110c4e0 -> B [assigned]
+00:52:00 | INFO    | qwenmesh.mesh_bus | send C -> B [task] a5a52baeec8c
+00:52:00 | INFO    | qwenmesh.leader | task 95b21110c4e0 assigned to B (load=1)
+00:52:01 | INFO    | qwenmesh.mesh_bus | task recorded 9ef13e6bfd13 -> D [assigned]
+00:52:01 | INFO    | qwenmesh.mesh_bus | send C -> D [task] 9c5554d7481c
+00:52:01 | INFO    | qwenmesh.leader | task 9ef13e6bfd13 assigned to D (load=1)
+00:52:16 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+00:52:16 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+00:52:16 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+00:52:16 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+00:52:16 | INFO    | qwenmesh.qwen_agent | QwenWorker D running (fallback poll, max-wait 2.0s)
+00:52:16 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+00:52:16 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+00:52:16 | INFO    | qwenmesh.qwen_agent | QwenWorker B running (fallback poll, max-wait 2.0s)
+00:52:19 | INFO    | qwenmesh.qwen_agent | task 9ef13e6bfd13 injected (SENT_SELECTOR: button[aria-label="Send"])
+00:52:19 | INFO    | qwenmesh.qwen_agent | task 95b21110c4e0 injected (SENT_SELECTOR: button[aria-label="Send"])
+00:52:24 | INFO    | qwenmesh.mesh_bus | task recorded 25a62b11f006 -> B [assigned]
+00:52:24 | INFO    | qwenmesh.mesh_bus | send C -> B [task] 63981ae398ad
+00:52:24 | INFO    | qwenmesh.leader | task 25a62b11f006 assigned to B (load=1)
+00:52:24 | INFO    | qwenmesh.mesh_bus | task recorded 6272ef0cf0de -> D [assigned]
+00:52:24 | INFO    | qwenmesh.mesh_bus | send C -> D [task] 4b8b365516f4
+00:52:24 | INFO    | qwenmesh.leader | task 6272ef0cf0de assigned to D (load=1)
+00:52:26 | INFO    | qwenmesh.qwen_agent | task 25a62b11f006 injected (SENT_ENTER)
+00:52:27 | INFO    | qwenmesh.qwen_agent | task 6272ef0cf0de injected (SENT_ENTER)
+00:54:52 | WARNING | qwenmesh.qwen_agent | injection attempt 1/3 hit transient CDP error (CDP error: {'code': -32000, 'message': 'Promise was collected'}); retrying
+01:39:22 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+01:39:22 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+01:39:27 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent D starting (stdio)
+01:39:27 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+01:39:27 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+01:39:27 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+01:39:27 | INFO    | qwenmesh.qwen_agent | QwenWorker D running (fallback poll, max-wait 2.0s)
+01:39:27 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+01:39:27 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+01:39:27 | INFO    | qwenmesh.qwen_agent | QwenWorker B running (fallback poll, max-wait 2.0s)
+01:41:07 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+01:41:08 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+01:41:08 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+01:41:08 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+01:41:08 | INFO    | qwenmesh.qwen_agent | QwenWorker D running (fallback poll, max-wait 2.0s)
+01:41:08 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+01:41:08 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+01:41:08 | INFO    | qwenmesh.qwen_agent | QwenWorker B running (fallback poll, max-wait 2.0s)
+01:52:19 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+01:52:19 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+01:52:21 | INFO    | qwenmesh.mesh_bus | task recorded 07a238a3a5b8 -> B [assigned]
+01:52:21 | INFO    | qwenmesh.mesh_bus | send C -> B [task] 8ac1b12cd270
+01:52:21 | INFO    | qwenmesh.leader | task 07a238a3a5b8 assigned to B (load=1)
+01:52:21 | INFO    | qwenmesh.mesh_bus | task recorded 28709e7a737c -> D [assigned]
+01:52:21 | INFO    | qwenmesh.mesh_bus | send C -> D [task] a5ae8f961451
+01:52:21 | INFO    | qwenmesh.leader | task 28709e7a737c assigned to D (load=1)
+01:52:25 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+01:52:25 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent D starting (stdio)
+01:52:25 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+01:52:25 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+02:00:59 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+02:00:59 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+02:01:00 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+02:01:00 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+02:01:00 | INFO    | qwenmesh.qwen_agent | QwenWorker D running (fallback poll, max-wait 2.0s)
+02:01:00 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+02:01:00 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+02:01:00 | INFO    | qwenmesh.qwen_agent | QwenWorker B running (fallback poll, max-wait 2.0s)
+02:01:00 | INFO    | qwenmesh.mesh_bus | task recorded 9e5cf4509cbf -> PW1 [assigned]
+02:01:00 | INFO    | qwenmesh.mesh_bus | send C -> PW1 [task] 66349079c953
+02:01:00 | INFO    | qwenmesh.leader | task 9e5cf4509cbf assigned to PW1 (load=1)
+02:01:00 | INFO    | qwenmesh.mesh_bus | task recorded a9d860dc1c0b -> PW1 [assigned]
+02:01:00 | INFO    | qwenmesh.mesh_bus | send C -> PW1 [task] b9fbea9627c7
+02:01:00 | INFO    | qwenmesh.leader | task a9d860dc1c0b assigned to PW1 (load=2)
+02:01:01 | WARNING | qwenmesh.qwen_agent | injection attempt 1/3 hit transient CDP error (CDP error: {'code': -32000, 'message': 'Promise was collected'}); retrying
+02:01:02 | INFO    | qwenmesh.qwen_agent | task 28709e7a737c injected (SENT_SELECTOR: button[aria-label="Send"])
+02:01:06 | INFO    | qwenmesh.qwen_agent | task 07a238a3a5b8 injected (SENT_ENTER)
+02:03:01 | INFO    | qwenmesh.qwen_agent | QwenWorker D cancelled
+02:03:01 | INFO    | qwenmesh.qwen_agent | QwenWorker B cancelled
+02:05:04 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+02:05:04 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+02:05:04 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+02:05:04 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+02:05:04 | INFO    | qwenmesh.qwen_agent | QwenWorker D running (fallback poll, max-wait 2.0s)
+02:05:04 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+02:05:04 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+02:05:04 | INFO    | qwenmesh.qwen_agent | QwenWorker B running (fallback poll, max-wait 2.0s)
+02:05:05 | INFO    | qwenmesh.mesh_bus | task recorded 4ff4df7c2e85 -> B [assigned]
+02:05:05 | INFO    | qwenmesh.mesh_bus | send C -> B [task] a09592fac31e
+02:05:05 | INFO    | qwenmesh.leader | task 4ff4df7c2e85 assigned to B (load=1)
+02:05:05 | INFO    | qwenmesh.mesh_bus | task recorded 94a6025c9dca -> D [assigned]
+02:05:05 | INFO    | qwenmesh.mesh_bus | send C -> D [task] f6dd6c02b8f8
+02:05:05 | INFO    | qwenmesh.leader | task 94a6025c9dca assigned to D (load=1)
+02:05:07 | INFO    | qwenmesh.qwen_agent | task 4ff4df7c2e85 injected (SENT_SELECTOR: button[aria-label="Send"])
+02:05:07 | INFO    | qwenmesh.qwen_agent | task 94a6025c9dca injected (SENT_SELECTOR: button[aria-label="Send"])
+02:08:06 | INFO    | qwenmesh.qwen_agent | QwenWorker D cancelled
+02:08:06 | INFO    | qwenmesh.qwen_agent | QwenWorker B cancelled
+02:11:37 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+02:11:37 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+02:11:37 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+02:11:37 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+02:11:37 | INFO    | qwenmesh.qwen_agent | QwenWorker D running (fallback poll, max-wait 2.0s)
+02:11:37 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+02:11:37 | INFO    | qwenmesh.watcher | BusEventWaiter started (fallback poll 250ms) on C:\Users\RAJEEV KUMAR\QwenMeshV2\data\mesh_bus.db
+02:11:37 | INFO    | qwenmesh.qwen_agent | QwenWorker B running (fallback poll, max-wait 2.0s)
+02:11:38 | INFO    | qwenmesh.mesh_bus | task recorded cc18f1da6e4e -> B [assigned]
+02:11:38 | INFO    | qwenmesh.mesh_bus | send C -> B [task] 3be2f51f6598
+02:11:38 | INFO    | qwenmesh.leader | task cc18f1da6e4e assigned to B (load=1)
+02:11:38 | INFO    | qwenmesh.mesh_bus | task recorded b5b689287f5c -> D [assigned]
+02:11:38 | INFO    | qwenmesh.mesh_bus | send C -> D [task] 73ab055b6b96
+02:11:38 | INFO    | qwenmesh.leader | task b5b689287f5c assigned to D (load=1)
+02:11:40 | INFO    | qwenmesh.qwen_agent | task cc18f1da6e4e injected (SENT_SELECTOR: button[aria-label="Send"])
+02:11:40 | INFO    | qwenmesh.qwen_agent | task b5b689287f5c injected (SENT_SELECTOR: button[aria-label="Send"])
+02:14:39 | INFO    | qwenmesh.qwen_agent | QwenWorker D cancelled
+02:14:39 | INFO    | qwenmesh.qwen_agent | QwenWorker B cancelled
+02:29:16 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+02:29:16 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+02:29:16 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+02:29:16 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+02:29:17 | INFO    | qwenmesh.mesh_bus | task recorded 215409d11c04 -> B [assigned]
+02:29:17 | INFO    | qwenmesh.mesh_bus | send C -> B [task] f417f11dcb8c
+02:29:17 | INFO    | qwenmesh.leader | task 215409d11c04 assigned to B (load=1)
+02:29:20 | INFO    | qwenmesh.qwen_agent | task 215409d11c04 injected (SENT_SELECTOR: button[aria-label="Send"])
+02:29:22 | INFO    | qwenmesh.mesh_bus | task recorded 8e81838131f8 -> D [assigned]
+02:29:22 | INFO    | qwenmesh.mesh_bus | send C -> D [task] d9feb59338fb
+02:29:22 | INFO    | qwenmesh.leader | task 8e81838131f8 assigned to D (load=1)
+02:29:24 | INFO    | qwenmesh.qwen_agent | task 8e81838131f8 injected (SENT_SELECTOR: button[aria-label="Send"])
+02:48:40 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+02:48:40 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+02:48:40 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+02:48:40 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+02:48:41 | INFO    | qwenmesh.mesh_bus | task recorded 82db79e8f16a -> B [assigned]
+02:48:41 | INFO    | qwenmesh.mesh_bus | send C -> B [task] 650e3586b72a
+02:48:41 | INFO    | qwenmesh.leader | task 82db79e8f16a assigned to B (load=2)
+02:48:41 | INFO    | qwenmesh.mesh_bus | task recorded f79cc6959894 -> D [assigned]
+02:48:41 | INFO    | qwenmesh.mesh_bus | send C -> D [task] 78de7f156271
+02:48:41 | INFO    | qwenmesh.leader | task f79cc6959894 assigned to D (load=2)
+02:48:44 | INFO    | qwenmesh.qwen_agent | task f79cc6959894 injected (SENT_SELECTOR: button[aria-label="Send"])
+02:48:45 | INFO    | qwenmesh.qwen_agent | task 82db79e8f16a injected (SENT_SELECTOR: button[aria-label="Send"])
+02:49:03 | INFO    | qwenmesh.qwen_agent | task f79cc6959894: Qwen did not call send_message, extracting from DOM
+02:49:03 | INFO    | qwenmesh.mesh_bus | send D -> C [result] 0ea902e70b49
+02:49:03 | INFO    | qwenmesh.qwen_agent | task f79cc6959894: sent extracted result to C
+02:49:03 | INFO    | qwenmesh.mesh_bus | knowledge posted by C: f79cc6959894:findings
+02:49:03 | INFO    | qwenmesh.leader | result collected: task=f79cc6959894 agent=D status=done
+02:49:06 | INFO    | qwenmesh.qwen_agent | task 82db79e8f16a: Qwen did not call send_message, extracting from DOM
+02:49:06 | INFO    | qwenmesh.mesh_bus | send B -> C [result] 2d4bd03e4344
+02:49:06 | INFO    | qwenmesh.qwen_agent | task 82db79e8f16a: sent extracted result to C
+02:49:07 | INFO    | qwenmesh.mesh_bus | knowledge posted by C: 82db79e8f16a:findings
+02:49:07 | INFO    | qwenmesh.leader | result collected: task=82db79e8f16a agent=B status=done
+02:49:07 | INFO    | qwenmesh.leader | mission pilot_v6_1786051121 aggregated: complete (2/2 done)
+03:02:36 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+03:12:46 | INFO    | qwenmesh.mesh_bus | mesh-bus MCP server for agent B starting (stdio)
+03:12:46 | INFO    | qwenmesh.mesh_bus | send B -> C [result] 0b9166eb8f98
+03:49:25 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+03:49:25 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+03:49:26 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+03:49:26 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+03:49:26 | INFO    | qwenmesh.mesh_bus | task recorded 1820d80ab5b3 -> B [assigned]
+03:49:26 | INFO    | qwenmesh.mesh_bus | send C -> B [task] 45243aa9a8ce
+03:49:26 | INFO    | qwenmesh.leader | task 1820d80ab5b3 assigned to B (load=2)
+03:49:27 | INFO    | qwenmesh.mesh_bus | task recorded 911f00972edc -> D [assigned]
+03:49:27 | INFO    | qwenmesh.mesh_bus | send C -> D [task] 433b5fb99164
+03:49:27 | INFO    | qwenmesh.leader | task 911f00972edc assigned to D (load=2)
+03:49:27 | INFO    | qwenmesh.mesh_bus | knowledge posted by C: native_test_9ff0ef5b:findings
+03:49:27 | INFO    | qwenmesh.leader | result collected: task=native_test_9ff0ef5b agent=B status=done structured=False
+03:49:30 | INFO    | qwenmesh.qwen_agent | task 911f00972edc injected (SENT_SELECTOR: button[aria-label="Send"])
+03:49:30 | INFO    | qwenmesh.qwen_agent | task 1820d80ab5b3 injected (SENT_SELECTOR: button[aria-label="Send"])
+03:49:48 | INFO    | qwenmesh.qwen_agent | task 911f00972edc: no structured output found, using raw text extraction
+03:49:48 | INFO    | qwenmesh.mesh_bus | send D -> C [result] 841c35641f86
+03:49:48 | INFO    | qwenmesh.qwen_agent | task 911f00972edc: sent result to C (structured=False)
+03:49:49 | INFO    | qwenmesh.mesh_bus | knowledge posted by C: 911f00972edc:findings
+03:49:49 | INFO    | qwenmesh.leader | result collected: task=911f00972edc agent=D status=done structured=False
+03:49:54 | INFO    | qwenmesh.qwen_agent | task 1820d80ab5b3: no structured output found, using raw text extraction
+03:49:54 | INFO    | qwenmesh.mesh_bus | send B -> C [result] ff6d74a7a565
+03:49:54 | INFO    | qwenmesh.qwen_agent | task 1820d80ab5b3: sent result to C (structured=False)
+03:49:55 | INFO    | qwenmesh.mesh_bus | knowledge posted by C: 1820d80ab5b3:findings
+03:49:55 | INFO    | qwenmesh.leader | result collected: task=1820d80ab5b3 agent=B status=done structured=False
+03:49:55 | INFO    | qwenmesh.leader | mission pilot_v7_1786054766 aggregated: complete (2/2 done)
+03:55:21 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+03:55:21 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+03:55:21 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+03:55:21 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+03:55:22 | INFO    | qwenmesh.mesh_bus | task recorded dbeec5e7615d -> B [assigned]
+03:55:22 | INFO    | qwenmesh.mesh_bus | send C -> B [task] 548588a9f3ca
+03:55:22 | INFO    | qwenmesh.leader | task dbeec5e7615d assigned to B (load=2)
+03:55:22 | INFO    | qwenmesh.mesh_bus | task recorded 2ee0982996b6 -> D [assigned]
+03:55:22 | INFO    | qwenmesh.mesh_bus | send C -> D [task] ce854d15cacf
+03:55:22 | INFO    | qwenmesh.leader | task 2ee0982996b6 assigned to D (load=2)
+03:55:25 | INFO    | qwenmesh.qwen_agent | task 2ee0982996b6 injected (SENT_SELECTOR: button[aria-label="Send"])
+03:55:25 | INFO    | qwenmesh.qwen_agent | task dbeec5e7615d injected (SENT_SELECTOR: button[aria-label="Send"])
+03:55:43 | INFO    | qwenmesh.qwen_agent | task dbeec5e7615d: no structured output found, using raw text extraction
+03:55:43 | INFO    | qwenmesh.mesh_bus | send B -> C [result] 6fb9c01610f6
+03:55:43 | INFO    | qwenmesh.qwen_agent | task dbeec5e7615d: sent result to C (structured=False)
+03:55:44 | INFO    | qwenmesh.mesh_bus | knowledge posted by C: dbeec5e7615d:findings
+03:55:44 | INFO    | qwenmesh.leader | result collected: task=dbeec5e7615d agent=B status=done structured=False
+03:55:46 | INFO    | qwenmesh.qwen_agent | task 2ee0982996b6: no structured output found, using raw text extraction
+03:55:46 | INFO    | qwenmesh.mesh_bus | send D -> C [result] c6096862064b
+03:55:46 | INFO    | qwenmesh.qwen_agent | task 2ee0982996b6: sent result to C (structured=False)
+03:55:47 | INFO    | qwenmesh.mesh_bus | knowledge posted by C: 2ee0982996b6:findings
+03:55:47 | INFO    | qwenmesh.leader | result collected: task=2ee0982996b6 agent=D status=done structured=False
+03:55:47 | INFO    | qwenmesh.leader | mission pilot_v7_1786055122 aggregated: complete (2/2 done)
+03:57:35 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+03:57:35 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+03:57:35 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+03:57:35 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+03:57:36 | INFO    | qwenmesh.mesh_bus | task recorded cd5708bd5e76 -> B [assigned]
+03:57:36 | INFO    | qwenmesh.mesh_bus | send C -> B [task] ed27d91964f0
+03:57:36 | INFO    | qwenmesh.leader | task cd5708bd5e76 assigned to B (load=2)
+03:57:37 | INFO    | qwenmesh.mesh_bus | task recorded 589eb86b6794 -> D [assigned]
+03:57:37 | INFO    | qwenmesh.mesh_bus | send C -> D [task] 74559cd9c9f5
+03:57:37 | INFO    | qwenmesh.leader | task 589eb86b6794 assigned to D (load=2)
+03:57:40 | INFO    | qwenmesh.qwen_agent | task 589eb86b6794 injected (SENT_SELECTOR: button[aria-label="Send"])
+03:57:40 | INFO    | qwenmesh.qwen_agent | task cd5708bd5e76 injected (SENT_SELECTOR: button[aria-label="Send"])
+03:58:04 | INFO    | qwenmesh.qwen_agent | task 589eb86b6794: no structured output found, using raw text extraction
+03:58:04 | INFO    | qwenmesh.mesh_bus | send D -> C [result] d2f3ceb46fce
+03:58:04 | INFO    | qwenmesh.qwen_agent | task 589eb86b6794: sent result to C (structured=False)
+03:58:04 | INFO    | qwenmesh.qwen_agent | task cd5708bd5e76: no structured output found, using raw text extraction
+03:58:04 | INFO    | qwenmesh.mesh_bus | send B -> C [result] f9b1c5e11fe0
+03:58:04 | INFO    | qwenmesh.qwen_agent | task cd5708bd5e76: sent result to C (structured=False)
+03:58:04 | INFO    | qwenmesh.mesh_bus | knowledge posted by C: 589eb86b6794:findings
+03:58:04 | INFO    | qwenmesh.leader | result collected: task=589eb86b6794 agent=D status=done structured=False
+03:58:04 | INFO    | qwenmesh.mesh_bus | knowledge posted by C: cd5708bd5e76:findings
+03:58:04 | INFO    | qwenmesh.leader | result collected: task=cd5708bd5e76 agent=B status=done structured=False
+03:58:04 | INFO    | qwenmesh.leader | mission pilot_v7_1786055256 aggregated: complete (2/2 done)
+04:01:35 | INFO    | qwenmesh.qwen_agent | QwenWorker B registered (port 9223)
+04:01:35 | INFO    | qwenmesh.qwen_agent | QwenWorker D registered (port 9225)
+04:01:35 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for D: 28 tools
+04:01:35 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for B: 28 tools
+04:01:36 | INFO    | qwenmesh.mesh_bus | task recorded 86a907bbedb6 -> B [assigned]
+04:01:36 | INFO    | qwenmesh.mesh_bus | send C -> B [task] ea6987fa8ca4
+04:01:36 | INFO    | qwenmesh.leader | task 86a907bbedb6 assigned to B (load=2)
+04:01:37 | INFO    | qwenmesh.mesh_bus | task recorded be5fab2eb908 -> D [assigned]
+04:01:37 | INFO    | qwenmesh.mesh_bus | send C -> D [task] ed98426c870e
+04:01:37 | INFO    | qwenmesh.leader | task be5fab2eb908 assigned to D (load=2)
+04:01:39 | INFO    | qwenmesh.qwen_agent | task be5fab2eb908 injected (SENT_SELECTOR: button[aria-label="Send"])
+04:01:40 | INFO    | qwenmesh.qwen_agent | task 86a907bbedb6 injected (SENT_SELECTOR: button[aria-label="Send"])
+04:02:01 | INFO    | qwenmesh.qwen_agent | task be5fab2eb908: no structured output found, using raw text extraction
+04:02:01 | INFO    | qwenmesh.mesh_bus | send D -> C [result] 83522e7791b1
+04:02:01 | INFO    | qwenmesh.qwen_agent | task be5fab2eb908: sent result to C (structured=False)
+04:02:01 | INFO    | qwenmesh.mesh_bus | knowledge posted by C: be5fab2eb908:findings
+04:02:01 | INFO    | qwenmesh.leader | result collected: task=be5fab2eb908 agent=D status=done structured=False
+04:02:16 | INFO    | qwenmesh.qwen_agent | task 86a907bbedb6: no structured output found, using raw text extraction
+04:02:16 | INFO    | qwenmesh.mesh_bus | send B -> C [result] 7b1a2a83d455
+04:02:16 | INFO    | qwenmesh.qwen_agent | task 86a907bbedb6: sent result to C (structured=False)
+04:02:17 | INFO    | qwenmesh.mesh_bus | knowledge posted by C: 86a907bbedb6:findings
+04:02:17 | INFO    | qwenmesh.leader | result collected: task=86a907bbedb6 agent=B status=done structured=False
+04:02:17 | INFO    | qwenmesh.leader | mission pilot_v8_1786055496 aggregated: complete (2/2 done)

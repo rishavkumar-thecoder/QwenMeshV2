@@ -1,0 +1,184 @@
+[01:40:08] ╔════════════════════════════════════════════════════╗
+[01:40:08] ║        QwenMesh V2 — Perfect Mesh Startup          ║
+[01:40:08] ╚════════════════════════════════════════════════════╝
+[01:40:08] plan: 9 components -> bridge_A, bridge_B, bridge_C, bridge_D, bridge_F, bridge_G, monitor, python_PW1, python_PW2
+[01:40:08]   bridge_A      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id A --auto-launch --poll 2.0 --headless
+[01:40:08]   bridge_B      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id B --auto-launch --poll 2.0 --headless
+[01:40:08]   bridge_C      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id C --auto-launch --poll 2.0
+[01:40:08]   bridge_D      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id D --auto-launch --poll 2.0 --headless
+[01:40:08]   bridge_F      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id F --auto-launch --poll 2.0 --headless
+[01:40:08]   bridge_G      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id G --auto-launch --poll 2.0 --headless
+[01:40:08]   monitor       C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.monitor --interval 15
+[01:40:08]   python_PW1    C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.python_agent --agent-id PW1
+[01:40:08]   python_PW2    C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.python_agent --agent-id PW2
+[01:40:19] ╔════════════════════════════════════════════════════╗
+[01:40:19] ║        QwenMesh V2 — Perfect Mesh Startup          ║
+[01:40:19] ╚════════════════════════════════════════════════════╝
+[01:40:19] ── QwenMesh V2 status ─────────────────────────────────
+[01:40:19] COMPONENT     AGENT   PID      ALIVE  CDP    LAST HEARTBEAT
+[01:40:19] ----------------------------------------------------------------------
+[01:40:19] (state file empty - mesh was never started by start_mesh.py)
+[01:40:19] 
+[01:40:19] Bus agents table:
+[01:40:19]   A       worker  qwen    offline  100563s ago
+[01:40:19]   B       worker  qwen    online   77882s ago
+[01:40:19]   C       leader  qwen    offline  100563s ago
+[01:40:19]   CTRL    leader  controlleronline   101702s ago
+[01:40:19]   D       worker  qwen    online   77898s ago
+[01:40:19]   F       worker  qwen    offline  100563s ago
+[01:40:19]   G       worker  qwen    offline  100563s ago
+[01:40:19]   PW1     worker  python  offline  101701s ago
+[01:41:33] ╔════════════════════════════════════════════════════╗
+[01:41:33] ║        QwenMesh V2 — Mesh Shutdown                 ║
+[01:41:33] ╚════════════════════════════════════════════════════╝
+[01:41:33] ── stopping tracked components
+[01:41:33]    (state file empty - nothing tracked)
+[01:41:33] ── sweeping leftover processes
+[01:41:36]    killing leftover mesh python pid=15672 ("C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe" ...)
+[01:55:26] ╔════════════════════════════════════════════════════╗
+[01:55:26] ║        QwenMesh V2 — Mesh Shutdown                 ║
+[01:55:26] ╚════════════════════════════════════════════════════╝
+[01:55:26] ── stopping tracked components
+[01:55:26]    (state file empty - nothing tracked)
+[01:55:26] ── sweeping leftover processes
+[01:55:28]    removed 0 leftover process(es)
+[01:55:28] ── WAL checkpoint done
+[01:55:28] 
+[01:55:28] SHUTDOWN COMPLETE - mesh is down.
+[01:55:41] ╔════════════════════════════════════════════════════╗
+[01:55:41] ║        QwenMesh V2 — Perfect Mesh Startup          ║
+[01:55:41] ╚════════════════════════════════════════════════════╝
+[01:55:41] plan: 9 components -> bridge_A, bridge_B, bridge_C, bridge_D, bridge_F, bridge_G, monitor, python_PW1, python_PW2
+[01:55:41]   bridge_A      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id A --auto-launch --poll 2.0 --headless
+[01:55:41]   bridge_B      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id B --auto-launch --poll 2.0 --headless
+[01:55:41]   bridge_C      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id C --auto-launch --poll 2.0
+[01:55:41]   bridge_D      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id D --auto-launch --poll 2.0 --headless
+[01:55:41]   bridge_F      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id F --auto-launch --poll 2.0 --headless
+[01:55:41]   bridge_G      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id G --auto-launch --poll 2.0 --headless
+[01:55:41]   monitor       C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.monitor --interval 15
+[01:55:41]   python_PW1    C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.python_agent --agent-id PW1
+[01:55:41]   python_PW2    C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.python_agent --agent-id PW2
+[02:21:45] ╔════════════════════════════════════════════════════╗
+[02:21:45] ║        QwenMesh V2 — Perfect Mesh Startup          ║
+[02:21:45] ╚════════════════════════════════════════════════════╝
+[02:21:45] plan: 3 components -> bridge_A, bridge_B, bridge_C
+[02:21:45]   bridge_A      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id A --auto-launch --poll 2.0 --headless
+[02:21:45]   bridge_B      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id B --auto-launch --poll 2.0 --headless
+[02:21:45]   bridge_C      C:\Users\RAJEEV KUMAR\QwenMeshV2\.venv\Scripts\python.exe -m qwenmesh.qwen_agent worker --agent-id C --auto-launch --poll 2.0
+[02:33:39] ╔════════════════════════════════════════════════════╗
+[02:33:39] ║        QwenMesh V2 — Perfect Mesh Startup          ║
+[02:33:39] ╚════════════════════════════════════════════════════╝
+[02:33:39] plan: 3 components -> bridge_A, bridge_B, bridge_C
+[02:33:39] ── phase 0: preflight
+[02:33:39]    preflight ok
+[02:33:39] ── phase 1: reconcile
+[02:33:39] ── phase 3: launch
+[02:33:39]    launched bridge_A      pid=10932   hidden  log=data/logs/bridge_A.log
+[02:33:39]    launched bridge_B      pid=15604   hidden  log=data/logs/bridge_B.log
+[02:33:39]    launched bridge_C      pid=10480   GUI     log=data/logs/bridge_C.log
+[02:33:39] ── phase 4: verify
+[02:33:39] -- verifying CDP ports (parallel, up to 150s)
+[02:33:44]    [ok] CDP :9224  agent C
+[02:33:46]    [ok] CDP :9222  agent A
+[02:33:46]    [ok] CDP :9223  agent B
+[02:33:46] -- verifying bus heartbeats (up to 90s)
+[02:33:55] 
+[02:33:55] ====================================================================================
+[02:33:55] COMPONENT     AGENT   MODE      PID      CDP    BUS      STATUS
+[02:33:55] ------------------------------------------------------------------------------------
+[02:33:55] bridge_A      A       headless  10932    ok     ok       OK
+[02:33:55] bridge_B      B       headless  15604    ok     ok       OK
+[02:33:56] bridge_C      C       GUI       10480    ok     ok       OK
+[02:33:56] ====================================================================================
+[02:33:56] 
+[02:33:56] Mesh is UP. Useful commands:
+[02:33:56]   .venv\Scripts\python.exe -m qwenmesh.meshctl dashboard    live status panel
+[02:33:56]   .venv\Scripts\python.exe -m qwenmesh.meshctl agents       agent table
+[02:33:56]   .venv\Scripts\python.exe -m qwenmesh.meshctl status       bus stats
+[02:33:56]   stop_mesh.py                          shut everything down
+[02:33:56] 
+[02:33:56] STARTUP SUCCESSFUL
+[05:01:50] ╔════════════════════════════════════════════════════╗
+[05:01:50] ║        QwenMesh V2 — Perfect Mesh Startup          ║
+[05:01:50] ╚════════════════════════════════════════════════════╝
+[05:01:50] plan: 3 components -> bridge_A, bridge_B, bridge_C
+[05:01:50] ── phase 0: preflight
+[05:01:50]    preflight ok
+[05:01:50] ── phase 1: reconcile
+[05:01:50]    bridge_A      stale state entry (pid dead) - will launch
+[05:01:50]    bridge_B      stale state entry (pid dead) - will launch
+[05:01:51]    bridge_C      stale state entry (pid dead) - will launch
+[05:01:51] ── phase 3: launch
+[05:01:51]    launched bridge_A      pid=1776    hidden  log=data/logs/bridge_A.log
+[05:01:51]    launched bridge_B      pid=3332    hidden  log=data/logs/bridge_B.log
+[05:01:51]    launched bridge_C      pid=4112    GUI     log=data/logs/bridge_C.log
+[05:01:51] ── phase 4: verify
+[05:01:51] -- verifying CDP ports (parallel, up to 150s)
+[05:01:56]    [ok] CDP :9224  agent C
+[05:01:58]    [ok] CDP :9222  agent A
+[05:01:58]    [ok] CDP :9223  agent B
+[05:01:58] -- verifying bus heartbeats (up to 90s)
+[05:02:08] 
+[05:02:08] ====================================================================================
+[05:02:08] COMPONENT     AGENT   MODE      PID      CDP    BUS      STATUS
+[05:02:09] ------------------------------------------------------------------------------------
+[05:02:10] bridge_A      A       headless  1776     ok     ok       OK
+[05:02:10] bridge_B      B       headless  3332     ok     ok       OK
+[05:02:11] bridge_C      C       GUI       4112     ok     ok       OK
+[05:02:11] ====================================================================================
+[05:02:11] 
+[05:02:11] Mesh is UP. Useful commands:
+[05:02:11]   .venv\Scripts\python.exe -m qwenmesh.meshctl dashboard    live status panel
+[05:02:11]   .venv\Scripts\python.exe -m qwenmesh.meshctl agents       agent table
+[05:02:11]   .venv\Scripts\python.exe -m qwenmesh.meshctl status       bus stats
+[05:02:11]   stop_mesh.py                          shut everything down
+[05:02:11] 
+[05:02:11] STARTUP SUCCESSFUL
+[05:44:23] ╔════════════════════════════════════════════════════╗
+[05:44:23] ║        QwenMesh V2 — Perfect Mesh Startup          ║
+[05:44:23] ╚════════════════════════════════════════════════════╝
+[05:44:23] plan: 3 components -> bridge_A, bridge_B, bridge_C
+[05:44:23] ── phase 0: preflight
+[05:44:23]    preflight ok
+[05:44:23] ── phase 1: reconcile
+[05:44:24]    bridge_A      stale state entry (pid dead) - will launch
+[05:44:24]    bridge_B      stale state entry (pid dead) - will launch
+[05:44:24]    bridge_C      stale state entry (pid dead) - will launch
+[05:44:24] ── phase 3: launch
+[05:44:24]    launched bridge_A      pid=13276   hidden  log=data/logs/bridge_A.log
+[05:44:24]    launched bridge_B      pid=13292   hidden  log=data/logs/bridge_B.log
+[05:44:24]    launched bridge_C      pid=12336   GUI     log=data/logs/bridge_C.log
+[05:44:24] ── phase 4: verify
+[05:44:24] -- verifying CDP ports (parallel, up to 150s)
+[05:44:29]    [ok] CDP :9224  agent C
+[05:44:31]    [ok] CDP :9222  agent A
+[05:44:31]    [ok] CDP :9223  agent B
+[05:44:32] -- verifying bus heartbeats (up to 90s)
+[05:44:44] 
+[05:44:44] ====================================================================================
+[05:44:44] COMPONENT     AGENT   MODE      PID      CDP    BUS      STATUS
+[05:44:44] ------------------------------------------------------------------------------------
+[05:44:46] bridge_A      A       headless  13276    ok     ok       OK
+[05:44:46] bridge_B      B       headless  13292    ok     ok       OK
+[05:44:47] bridge_C      C       GUI       12336    ok     ok       OK
+[05:44:47] ====================================================================================
+[05:44:47] 
+[05:44:47] Mesh is UP. Useful commands:
+[05:44:47]   .venv\Scripts\python.exe -m qwenmesh.meshctl dashboard    live status panel
+[05:44:47]   .venv\Scripts\python.exe -m qwenmesh.meshctl agents       agent table
+[05:44:47]   .venv\Scripts\python.exe -m qwenmesh.meshctl status       bus stats
+[05:44:47]   stop_mesh.py                          shut everything down
+[05:44:47] 
+[05:44:47] STARTUP SUCCESSFUL
+[06:33:02] ╔════════════════════════════════════════════════════╗
+[06:33:02] ║        QwenMesh V2 — Mesh Shutdown                 ║
+[06:33:02] ╚════════════════════════════════════════════════════╝
+[06:33:02] ── stopping tracked components
+[06:33:02]    stopping bridge_A (pid 13276) + process tree
+[06:33:03]    stopping bridge_B (pid 13292) + process tree
+[06:33:04]    stopping bridge_C (pid 12336) + process tree
+[06:33:05] ── sweeping leftover processes
+[06:33:10]    removed 0 leftover process(es)
+[06:33:10] ── WAL checkpoint done
+[06:33:10] 
+[06:33:10] SHUTDOWN COMPLETE - mesh is down.

@@ -1,0 +1,25 @@
+07:22:59 | INFO    | qwenmesh.mesh_bus | send LEADG -> G [task] 7805e9853eb3
+07:22:59 | INFO    | qwenmesh.qwen_agent | QwenWorker G registered (port 9227)
+07:22:59 | INFO    | qwenmesh.qwen_agent | mesh bridge ready for G: 6 tools
+07:23:01 | INFO    | qwenmesh.qwen_agent | task qe1 injected (SENT_SELECTOR: button[aria-label="Send"])
+07:23:38 | WARNING | qwenmesh.qwen_agent | injection attempt 1/3 hit transient CDP error (CDP error: {'code': -32000, 'message': 'Promise was collected'}); retrying
+Traceback (most recent call last):
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\tests\test_qwen_e2e.py", line 239, in <module>
+    raise SystemExit(asyncio.run(main()))
+                     ~~~~~~~~~~~^^^^^^^^
+  File "F:\anaconda3\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "F:\anaconda3\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "F:\anaconda3\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\tests\test_qwen_e2e.py", line 118, in main
+    return await _run()
+           ^^^^^^^^^^^^
+  File "C:\Users\RAJEEV KUMAR\QwenMeshV2\tests\test_qwen_e2e.py", line 230, in _run
+    assert result_payload, "TIMEOUT: Qwen never reported back"
+           ^^^^^^^^^^^^^^
+AssertionError: TIMEOUT: Qwen never reported back

@@ -1,0 +1,27 @@
+{
+  "mission_id": "m_20260803_050052",
+  "name": "Sample Deterministic Mission",
+  "objective": "Prove the v2 mesh can run a multi-step mission: two parallel file writes, then a directory listing that depends on both.\n",
+  "success": true,
+  "finished_at": "2026-08-03T05:00:56.895861",
+  "tasks": {
+    "write_alpha": {
+      "status": "done",
+      "retries": 0,
+      "result": "Error: ENOENT: no such file or directory, open 'C:\\Users\\RAJEEV KUMAR\\QwenMeshV2\\data\\sample_mission\\alpha.txt'",
+      "agent": "PW1"
+    },
+    "write_beta": {
+      "status": "done",
+      "retries": 0,
+      "result": "Error: ENOENT: no such file or directory, open 'C:\\Users\\RAJEEV KUMAR\\QwenMeshV2\\data\\sample_mission\\beta.txt'",
+      "agent": "PW1"
+    },
+    "verify_both": {
+      "status": "done",
+      "retries": 0,
+      "result": "[NOT_FOUND] sample_mission \u2014 path does not exist",
+      "agent": "PW1"
+    }
+  }
+}
